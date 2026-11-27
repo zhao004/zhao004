@@ -17,16 +17,21 @@
 
 ---
 
-## 👨‍💻 About Me
+## 📊 GitHub Stats
 
-- 🐍 主要使用 **Python**
-- ⚡ 专注 **FastAPI** 后端开发
-- 📱 使用 **Flutter** 开发跨平台应用
-- 🗄️ 熟悉 **MySQL / Redis / Docker**
-- 🔧 喜欢研究 **Windows API / 系统编程**
-- 🌱 持续学习新技术，乐于分享与开源
-
----
+<div align="center">
+  <!-- 统计卡片保持等高，并按系统主题切换。 -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=zhao004&amp;show_icons=true&amp;commits_year=2026&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=zhao004&amp;show_icons=true&amp;commits_year=2026&amp;theme=default">
+    <img alt="zhao004 的 GitHub 统计" src="https://github-stats-extended.vercel.app/api?username=zhao004&amp;show_icons=true&amp;commits_year=2026&amp;theme=default" height="195">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=zhao004&amp;layout=compact&amp;theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=zhao004&amp;layout=compact&amp;theme=default">
+    <img alt="zhao004 的常用编程语言" src="https://github-stats-extended.vercel.app/api/top-langs?username=zhao004&amp;layout=compact&amp;theme=default" height="195">
+  </picture>
+</div>
 
 ## 🛠 Tech Stack
 
@@ -60,5 +65,4 @@
 <img src="https://skillicons.dev/icons?i=python,dart,php,java,kotlin,js,c" />
 </p>
 
-
-</div>
+---
